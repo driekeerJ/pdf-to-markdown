@@ -1,0 +1,7 @@
+# PDF to Markdown Converter - Dependencies
+
+# PDF processing
+PyMuPDF==1.23.8
+
+# Image processing
+Pillow==10.1.0
